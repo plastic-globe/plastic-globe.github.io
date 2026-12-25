@@ -7,9 +7,3 @@ author_profile: true
 ---
 
 这里收集生活记录、日常观察、随笔和闲谈。
-
-给文章归到这个目录时，在文章开头写：
-
-```yaml
-categories: [life-chat]
-```
